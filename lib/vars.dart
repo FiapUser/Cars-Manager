@@ -1,0 +1,20 @@
+import 'package:flutter/material.dart';
+
+bool valcheck_seg = false;
+bool valcheck_gps = false;
+bool valswi = false;
+String seg = "";
+double valsli = 0;
+bool vistex = false;
+int valoraldt = 0;
+Color color = Colors.blueGrey;
+String resClient = "";
+String resVe = "Carro Econômico";
+int resDias = 0;
+String resSeg = "Sem seguro";
+String resGps = "Sem GPS";
+String resMot = "Sem motorista";
+int resBrut = 0;
+int resDescont = 0;
+int resValorFinal = 0;
+int q = 0;
